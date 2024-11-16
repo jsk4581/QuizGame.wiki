@@ -36,7 +36,8 @@ QUIZ_END:Your total score: X/Y
 클라이언트 -> 서버 메시지    
 [ANSWER, 답변전송]  
 ANSWER:<user_answer>    
--	<user_answer>: 클라이언트가 제출한 답변의 내용.
+-	<user_answer>: 클라이언트가 제출한 답변의 내용.   
+
 
 
 ### SERVER
