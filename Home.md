@@ -1,5 +1,5 @@
 # Quiz Game Over the Cloud
-## Developing a simple quiz game application using Java sockets, where the client can connect to the serverto play a text-based quiz.
+*  Developing a simple quiz game application using Java sockets, where the client can connect to the serverto play a text-based quiz.
 
 
 ### Overview
